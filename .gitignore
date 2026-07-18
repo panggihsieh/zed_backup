@@ -1,0 +1,19 @@
+# Runtime output
+backups/
+logs/
+*.partial
+
+# CMake and Visual Studio build output
+build/
+out/
+.vs/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.sln
+*.vcxproj*
+*.user
+
+# Local editor and agent state
+.zed/
+.codex/
